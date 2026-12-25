@@ -1,19 +1,19 @@
 ﻿<#
-  Base64-Poshverter.ps1 - Image to base64 converter for Windows (ps1 or ps2exe). Built on BigBlow_PoshTemplate.
+  Base64-Poshverter.ps1 - Image to base64 converter for Windows. Built on BigBlow_PoshTemplate.
 
   # --- Properties ---
   Title       : Base64-Poshverter
   Description : Convert images to base64 text: file, clipboard or drag and drop.
   Version     : 1.0.0					# File and product version (1 to 4 numbers)
-  Product     :							# Product name (empty = Title)
-  Author      :	frbigblow				# fills Company and Copyright when they are empty
-  Company     :							# Publisher / company
+  Product     :	Base64-Poshverter
+  Author      :	FrBigBlow
+  Company     :	FrBigBlow
   Copyright   :							# empty = (c) year + Author
   Trademark   :							# Legal trademarks
   Repository  : https://github.com/frbigblow/Base64-Poshverter
 
   # --- Files (paths relative to the script folder) ---
-  Icon        :							# .ico (empty = MyScript.ico if present)
+  Icon        :	docs\img\Base64-Poshverter.ico
   Output      :							# exe name or path (empty = MyScript.exe)
   EmbedFiles  :							# target=source ; target=source  (extracted at startup)
 

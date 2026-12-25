@@ -26,7 +26,7 @@ English and the Base64-Poshverter theme are built in. The other languages and th
 ## Compile (optional)
 ```powershell
 Install-Module ps2exe -Scope CurrentUser
-Invoke-ps2exe .\Base64-Poshverter.ps1 .\Base64-Poshverter.exe -noConsole -STA -iconFile .\Base64-Poshverter.ico -title 'Base64-Poshverter' -product 'Base64-Poshverter' -company 'frbigblow' -version '1.0.0.0' -copyright '(c) 2026 frbigblow'
+Invoke-ps2exe .\Base64-Poshverter.ps1 .\Base64-Poshverter.exe -noConsole -STA -iconFile .\docs\img\Base64-Poshverter.ico -title 'Base64-Poshverter' -product 'Base64-Poshverter' -company 'FrBigBlow' -version '1.0.0.0' -copyright '(c) 2026 FrBigBlow'
 ```
 
 See [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md).

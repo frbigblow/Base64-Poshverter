@@ -22,6 +22,7 @@ A pasted image is converted to PNG. A file is encoded as it is, without any chan
 | Item | Content |
 |---|---|
 | `config.json` | Settings |
+| `Base64-Poshverter.ico` | Program icon, used by the shortcuts. Written at startup from the copy built into the script. |
 | `lang\`, `themes\` | Installed languages and themes |
 | `.base\` (inside both) | Original copies used for updates. Do not edit. |
 | `remote.json` | Cached list of the files available on GitHub |
@@ -32,6 +33,9 @@ A pasted image is converted to PNG. A file is encoded as it is, without any chan
 - Add one locally: drop the JSON file in the data folder.
 - New text: add the key to the English block in the script and to every `lang/*.json`.
 - Updates keep the values you edited.
+
+## Icon
+The source file is `docs/img/Base64-Poshverter.ico`, used to compile the `.exe`. The same icon is built into the script (`$AppIconBase64`): update both when you change it.
 
 ## Release
 1. Increase `$Version`.
